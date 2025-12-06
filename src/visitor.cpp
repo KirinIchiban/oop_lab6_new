@@ -1,5 +1,5 @@
-#include "visitor.h"
-#include "NPC.h"
+#include "../include/visitor.h"
+#include "../include/NPC.h"
 #include <iostream>
 #include <cmath>
 #include <algorithm>

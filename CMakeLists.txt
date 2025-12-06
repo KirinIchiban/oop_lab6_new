@@ -1,14 +1,14 @@
 cmake_minimum_required(VERSION 3.10)
-project(lab6 LANGUAGES CXX)
+project(lr6 LANGUAGES CXX)
 
 add_compile_options(-Wall)  
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)  
 
-add_library(lab6_lib src/factory.cpp src/npc.cpp src/observer.cpp src/visitor.cpp src/dungeon.cpp)
-target_include_directories(lab6_lib PUBLIC include)
-add_executable(lab6_exe main.cpp)
-target_link_libraries(lab6_exe PRIVATE lab6_lib)
+add_library(lr6_lib src/factory.cpp src/npc.cpp src/observer.cpp src/visitor.cpp src/dungeon.cpp)
+target_include_directories(lr6_lib PUBLIC include)
+add_executable(l6_exe main.cpp)
+target_link_libraries(l6_exe PRIVATE lr6_lib)
 
 #для тестов
 include(FetchContent)

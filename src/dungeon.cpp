@@ -1,6 +1,6 @@
-#include "dungeon.h"
-#include "factory.h"
-#include "observer.h"
+#include "../include/dungeon.h"
+#include "../include/factory.h"
+#include "../include/observer.h"
 #include <iostream>
 #include <fstream>
 

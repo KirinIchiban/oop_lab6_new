@@ -1,7 +1,7 @@
-#include "observer.h"
+#include "../include/observer.h"
 #include <fstream>
 #include <iostream>
-#include "NPC.h"
+#include "../include/NPC.h"
 
 
 FileObserver::FileObserver(const std::string& filename) : filename(filename) {

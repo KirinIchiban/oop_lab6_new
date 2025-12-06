@@ -1,11 +1,11 @@
 #include <gtest/gtest.h>
 #include <filesystem>
-#include "../include/point.h"
-#include "../include/NPC.h"
-#include "../include/factory.h"
-#include "../include/visitor.h"
-#include "../include/observer.h"
-#include "../include/dungeon.h"
+#include "include/point.h"
+#include "include/NPC.h"
+#include "include/factory.h"
+#include "include/visitor.h"
+#include "include/observer.h"
+#include "include/dungeon.h"
 #include <memory>
 #include <fstream>
 

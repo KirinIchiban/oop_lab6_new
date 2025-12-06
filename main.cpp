@@ -1,5 +1,5 @@
-#include "dungeon.h"
-#include "observer.h"
+#include "include/dungeon.h"
+#include "include/observer.h"
 #include <iostream>
 #include <limits>
 

@@ -1,5 +1,5 @@
-#include "factory.h"
-#include "NPC.h"
+#include "../include/factory.h"
+#include "../include/NPC.h"
 #include <fstream>
 
 
