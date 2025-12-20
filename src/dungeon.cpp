@@ -6,6 +6,18 @@
 
 
 void Dungeon::addNPC(const NPCtype& type, const std::string& name, unsigned int x, unsigned int y) {
+    // Проверка уникальности имени
+    for (const auto& npc : npcs) {
+        if (npc->getName() == name) {
+            std::cerr << "NPC with name '" << name << "' already exists!\n";
+            return;
+        }
+        if (npc->getX() == x && npc->getY() == y) {
+            std::cerr << "Position (" << x << ", " << y << ") is already occupied!\n";
+            return;
+        }
+    }
+
     auto npc = NPC_factory_create::create_npc(type, name, x, y);
     if (npc)
         npcs.push_back(npc);
@@ -40,8 +52,8 @@ void Dungeon::save(const std::string& filename) {
         if (!npc->isAlive()) continue;
 
         std::string msg = npc->getTypeStr() + " " + npc->getName() +
-                          " [" + std::to_string(npc->getX()) +
-                          ", " + std::to_string(npc->getY()) + "]";
+                          " " + std::to_string(npc->getX()) +
+                          " " + std::to_string(npc->getY());
         observerManager->notify(msg);
     }
 }

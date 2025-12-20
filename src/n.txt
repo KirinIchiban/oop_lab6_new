@@ -1,0 +1,3 @@
+Elf L 500 500
+Druid D 450 450
+Knight K 200 200
